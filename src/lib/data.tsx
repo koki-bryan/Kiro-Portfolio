@@ -1,61 +1,58 @@
 import type { Project, Experience, Testimonial } from "./types";
+import pic1 from "/resumind.png";
+import pic2 from "/prefixTree.png";
+import pic3 from "/fi-track.png";
 
 export const projects: Project[] = [
   {
-    name: "DevFlow",
+    name: "Resumind",
     description:
-      "A full-stack project management tool built for developer teams — real-time updates, kanban boards, and GitHub integration.",
-    stack: ["React", "Express", "PostgreSQL", "Socket.io"],
-    demo: "#",
-    github: "https://github.com/koki-bryan",
-    year: "2024",
+      "AI-powered resume analyzer that surfaces gaps in keywords, structure, and ATS compatibility — built on Puter's client-side AI with zero backend.",
+    stack: ["React", "Puter", "Tailwind CSS"],
+    demo: "https://ai-resume-analyzer-eight-delta.vercel.app/",
+    github: "https://github.com/koki-bryan/ai-resume-analyzer",
+    year: "2025",
+    image: pic1,
   },
   {
-    name: "PulseAPI",
+    name: "Autoprefixer Sim",
     description:
-      "RESTful API monitoring dashboard with uptime tracking, latency graphs, and automated alerting via webhooks.",
-    stack: ["Python", "FastAPI", "Redis", "React"],
+      "Interactive simulation of CSS autoprefixing — paste any stylesheet and watch vendor prefixes get injected in real time across browser targets.",
+    stack: ["React", "Tailwind CSS"],
     demo: "#",
-    github: "https://github.com/koki-bryan",
-    year: "2024",
+    github: "https://github.com/koki-bryan/Prefix-Tree",
+    year: "2025",
+    image: pic2,
   },
   {
-    name: "Folio CMS",
+    name: "Fi-Track",
     description:
-      "Headless content management system with a drag-and-drop editor, media library, and multi-tenant support.",
-    stack: ["React", "Node.js", "MongoDB", "AWS S3"],
+      "Personal finance tracker with transaction logging, budget breakdowns, and interactive spending charts across categories and time ranges.",
+    stack: ["React", "TypeScript", "Express", "PostgreSQL", "Recharts"],
     demo: "#",
-    github: "https://github.com/koki-bryan",
-    year: "2023",
+    github: "https://github.com/koki-bryan/finance-tracker",
+    year: "2025",
+    image: pic3,
   },
 ];
 
 export const experiences: Experience[] = [
   {
-    company: "[Company Name]",
-    role: "Full Stack Developer",
-    period: "2023 — Present",
-    achievements: [
-      "Architected and shipped a customer-facing dashboard serving 10k+ monthly active users.",
-      "Reduced API response times by 40% through query optimization and Redis caching.",
-    ],
-  },
-  {
-    company: "[Previous Company]",
+    company: "The Wagyu Wagon",
     role: "Frontend Developer",
-    period: "2021 — 2023",
+    period: "Apr 2026 - Present",
     achievements: [
-      "Led migration from legacy jQuery codebase to React, improving maintainability and performance.",
-      "Collaborated with design team to build a reusable component library used across 5 products.",
+      "Enhanced Marketing and Data Insights",
+      "Expanded Reach and Improved Customer Service",
     ],
   },
   {
-    company: "[Freelance / Agency]",
-    role: "Web Developer",
-    period: "2019 — 2021",
+    company: "Alorica",
+    role: "Customer Service Representative",
+    period: "Jun 2025 - Oct 2025",
     achievements: [
-      "Delivered 20+ client websites with a focus on performance and accessibility.",
-      "Built custom Python automation scripts that saved clients 10+ hours per week.",
+      "Leveraged my background as a Computer Science student to improve team efficiency by automating a repetitive copy-paste process using Google Apps Script—saving time, reducing errors, and allowing colleagues to focus on higher-value tasks.",
+      "Accurately assess and validate consumer reports, resolving 1000+ cases weekly with strong attention to detail and compliance standards.",
     ],
   },
 ];
@@ -65,19 +62,19 @@ export const testimonials: Testimonial[] = [
     quote:
       "Sean has an exceptional ability to translate complex requirements into clean, maintainable code. He's one of the most reliable engineers I've worked with.",
     name: "John Doe",
-    role: "Engineering Manager, [Company]",
+    role: "Engineering Manager, Alorica",
   },
   {
     quote:
       "Working with Sean was a pleasure. He brings both technical depth and a strong design sensibility — rare in a full-stack developer.",
     name: "Jane Doe",
-    role: "Product Lead, [Company]",
+    role: "Product Lead, Accenture",
   },
   {
     quote:
       "Sean delivered our project ahead of schedule and exceeded every expectation. His Python work saved us countless hours of manual processing.",
     name: "Kiro Sheesh",
-    role: "Founder, [Startup]",
+    role: "Founder, Frista",
   },
 ];
 
@@ -95,7 +92,7 @@ export const skills = {
     "Problem Solving",
     "System Design",
     "Team Collaboration",
-    "Technical Writing",
+    "Critical Thinking",
     "Mentoring",
   ],
 };
